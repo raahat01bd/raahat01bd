@@ -51,12 +51,12 @@ Quality is not just a responsibility for me — it is a **professional mindset**
 
 ---
 
-## 📫 Let’s Connect
+## 📫 Connect with Me
 
-[![GitHub](https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/github.svg)](https://github.com/raahat01bd)  
-[![LinkedIn](https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg)](https://www.linkedin.com/in/md-rahat-ali-034a2a328/)  
-[![Facebook](https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/facebook.svg)](https://www.facebook.com/md.rahat.ali.2210)  
-[![Instagram](https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/instagram.svg)](https://www.instagram.com/its.rahat.bd/)
+[![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raahat01bd)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-rahat-ali-034a2a328/)  
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/md.rahat.ali.2210)  
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/its.rahat.bd/)
 
 ---
 
