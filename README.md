@@ -1,18 +1,68 @@
-### Hi there 👋, It's Rahat Ali
-#### I'm a "Software Developer"..!
-![I'm a "Software Developer"..!](https://images.unsplash.com/photo-1556075798-4825dfaaf498?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fGdpdGh1YnxlbnwwfHwwfHx8MA%3D%3D)
+# 👋 Hi there, I'm Rahat Ali
+### 🧪 Software Quality Assurance (SQA) & Automation Engineer
+**SQA Engineer with a Developer’s Mindset — Quality First, Always**
 
-I am a dedicated, organized and methodical individual. I have good interpersonal skills, am an excellent team worker and am keen and very willing to learn and develop new skills. I am reliable and dependable and often seek new responsibilities within a wide range of employment areas. I have an active and dynamic approach to work and getting things done. I am determined and decisive. I identify and develop opportunities.
+![Software Quality Assurance](https://images.unsplash.com/photo-1556075798-4825dfaaf498?w=1200&auto=format&fit=crop&q=80)
 
-Skills:  / JS / HTML / CSS / C / C++ / C# / Java / Python / Graphics Designing / B2B lead generation / Social media marketing.
+---
 
-- 🔭 I’m currently working on Development 
-- 🌱 I’m currently learning PHP, MySQL 
-- 👯 I’m looking to collaborate on GitHub 
-- 💬 Ask me about Web Development 
+## 👨‍💻 About Me
 
+I am a **Professional Software Quality Assurance (SQA) Engineer** with a strong background in web development and a clear career focus on **QA, SQA, and Automation Testing**.  
+My development experience enables me to deeply understand **application architecture, workflows, and real-world user behavior**, giving me a strong edge in ensuring software quality.
 
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/https://github.com/raahat01bd)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/https://www.linkedin.com/in/md-rahat-ali-034a2a328?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg' alt='facebook' height='40'>](https://www.facebook.com/https://www.facebook.com/md.rahat.ali.2210)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg' alt='instagram' height='40'>](https://www.instagram.com/https://www.instagram.com/its.rahat.bd//)  
+I work across the complete **SDLC & STLC**, ensuring products meet both **functional and non-functional quality standards** through structured testing processes and automation strategies.
 
-<a href='https://archiveprogram.github.com/'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/acbadge.gif' width='40' height='40'></a> <a href='https://docs.github.com/en/developers'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/devbadge.gif' width='40' height='40'></a> <a href='https://github.com/pricing'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/pro.gif' width='40' height='40'></a> <a href='https://stars.github.com/'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/starbadge.gif' width='35' height='35'></a> <a href='https://docs.github.com/en/github/supporting-the-open-source-community-with-github-sponsors'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/sponsorbadge.gif' width='35' height='35'></a> 
+---
 
+## 🧪 What I Do Best
+
+- ✅ **Manual Testing & Automation Testing**  
+- ✅ **Test Planning, Test Case Design & Defect Tracking**  
+- ✅ **Regression, Smoke & Release Testing**  
+- ✅ **Web Automation** using Selenium, Cypress & Playwright  
+- ✅ **REST API Testing**  
+- ✅ **CI/CD-supported Continuous Testing**  
+- ✅ **Quality Process Improvement & Risk Analysis**
+
+---
+
+## 🛠️ Technical Skills
+
+**QA & Automation:**  
+Selenium • Cypress • Playwright • Manual Testing • API Testing • CI/CD • SDLC • STLC  
+
+**Development Background:**  
+HTML • CSS • Bootstrap • Tailwind CSS • JavaScript • React.js • Vue.js  
+PHP • Laravel • Python • Django • MySQL  
+
+**Other Skills:**  
+Bug Reporting • Root Cause Analysis • Cross-team Collaboration • Documentation  
+
+---
+
+## 🎯 Career Focus
+
+- 🔍 **Primary Role:** SQA / QA / Automation Engineer  
+- 🚀 **Focus:** Delivering high-quality, stable, and user-centric software  
+- 🤝 **Collaboration:** Strong communication with developers & stakeholders  
+
+Quality is not just a responsibility for me — it is a **professional mindset**.
+
+---
+
+## 📫 Let’s Connect
+
+[![GitHub](https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/github.svg)](https://github.com/raahat01bd)  
+[![LinkedIn](https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg)](https://www.linkedin.com/in/md-rahat-ali-034a2a328/)  
+[![Facebook](https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/facebook.svg)](https://www.facebook.com/md.rahat.ali.2210)  
+[![Instagram](https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/instagram.svg)](https://www.instagram.com/its.rahat.bd/)
+
+---
+
+## ⭐ GitHub Activity & Learning
+
+- 🔭 Currently working on **QA & Automation Projects**  
+- 🌱 Exploring **Advanced Test Automation & CI/CD**  
+- 👯 Open to collaboration on **QA, Automation & Testing Tools**  
+- 💬 Ask me about **SQA, QA, Automation Testing & Web Quality**
