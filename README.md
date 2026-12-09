@@ -47,8 +47,6 @@ I work across the **SDLC and STLC**—combining structured manual testing, clear
 
 ## 📂 Highlighted QA & Engineering Work
 
-> *Pin your best QA/automation repositories on GitHub and link them below:*
-
 - **[Automation Framework / Test Suite Repo](#)** — Automated UI & workflow test scripts with clear setup and reporting.
 - **[API & Functional Testing Samples](#)** — Test cases, validation checks, and sample defect/bug documentation.
 - **[Web Application Project](#)** — Full-stack or frontend build demonstrating end-to-end feature flow and UI structure.
