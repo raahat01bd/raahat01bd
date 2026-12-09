@@ -2,8 +2,6 @@
 ### Software Quality Assurance (SQA) & Automation Engineer
 **SQA Engineer with a Developer’s Mindset — Catching edge cases before users do.**
 
-![Software Quality Assurance](https://images.unsplash.com/photo-1556075798-4825dfaaf498?w=1200&auto=format&fit=crop&q=80)
-
 ---
 
 ## 👨‍💻 About Me
